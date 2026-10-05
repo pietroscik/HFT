@@ -1,5 +1,7 @@
 # High-Frequency Trading with Reinforcement Learning
 
+> 🔬 **Stato**: Esplorazione sperimentale — studio di ricerca su RL e regimi di mercato; nessun uso operativo di trading.
+
 This project implements a simplified high-frequency trading (HFT) strategy based on the principles of reinforcement learning, as described in the paper "MacroHFT: Memory Augmented Context-aware Reinforcement Learning On High Frequency Trading".
 
 The strategy uses a hierarchical approach with two levels of agents:
@@ -44,7 +46,8 @@ For a detailed explanation of the clustering process and an analysis of the resu
     pip install -r requirements.txt
     ```
 
-3.  **Set up Binance API keys:**
+3.  **S
+et up Binance API keys:**
     Open the `src/data_fetcher.py` file and replace the placeholder API keys with your own. For better security, it's recommended to set these as environment variables (`BINANCE_API_KEY` and `BINANCE_API_SECRET`).
 
 ## Running the Pipeline
@@ -89,4 +92,5 @@ The pipeline should be run in the following order. All commands should be run fr
 
 ## Disclaimer
 
-This project is for educational purposes only and is not intended as financial advice. The trading strategy is a simplified implementation and has not been tested for real-world trading. Trading cryptocurrencies involves significant risk.
+This project is for educational purposes only and is not intended as financial advice. The trading strategy is a simplified implementation and has not been tested for real-world trading. Tradin
+g cryptocurrencies involves significant risk.
